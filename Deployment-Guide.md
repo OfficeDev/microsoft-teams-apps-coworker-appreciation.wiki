@@ -1,5 +1,3 @@
-Shoutout for Teams Prototype – Setup Guide
-
 Step 1 – Creating the SharePoint Site
 
 1.	Open https://portal.office.com and logon with a user who has permissions to create SharePoint Online sites.
