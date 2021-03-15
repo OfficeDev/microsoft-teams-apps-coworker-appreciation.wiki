@@ -90,6 +90,6 @@ This step will update the button of the message sent to users with the address o
 
 `https://teams.microsoft.com/l/entity/<entityid>/<short>?webUrl=<websiteurl>`
 
-Replace the values for <entityid>, <short> and <websiteurl> by the ones saved before.
+Replace the values for `<entityid>`, `<short>` and `<websiteurl>` by the ones saved before.
 
 7.	Click Save.
