@@ -1,3 +1,5 @@
+Shoutout for Teams Prototype – Setup Guide
+
 Step 1 – Creating the SharePoint Site
 
 1.	Open https://portal.office.com and logon with a user who has permissions to create SharePoint Online sites.
@@ -7,7 +9,6 @@ Step 1 – Creating the SharePoint Site
 5.	Optionally provide additional users to be administrators for the site and click Finish.
 6.	Save the URL for the site you created, you will need that in the future.
 7.	Configure permissions appropriately. You need to give permissions to the users that will use the app.
-
 Step 2 – Create the SharePoint Lists importing and using the ShoutOut_DeploySPLists flow
 
 1.	Open https://powerautomate.microsoft.com and logon with a user who has permissions to create/import flows.
@@ -24,7 +25,6 @@ Step 2 – Create the SharePoint Lists importing and using the ShoutOut_DeploySP
 12.	Click My Flows, select the ShoutOut_DeploySPLists flow and click Run. 
 13.	Click Run Flow.
 14.	Click Done.
-
 Step 3 – Import the Power Apps and change SharePoint connections
 
 1.	Open https://powerapps.microsoft.com and logon with a user who has permissions to create/import powerapps.
@@ -45,7 +45,6 @@ Step 3 – Import the Power Apps and change SharePoint connections
 16.	On the right-hand bar, type the url of the SharePoint site created on the first step and click connect. 
 17.	Select Shoutout, and ShoutoutSummary and click Connect
 18.	Save the App. Publish and share it with all users.
-
 Step 4 – Configure the Teams App
 
 1.	Open https://powerapps.microsoft.com and logon with a user who has permissions to create/import PowerApps.
@@ -59,7 +58,6 @@ Step 4 – Configure the Teams App
 9.	Save the manifest.json file.
 10.	Zip the manifest.json, color.png and outline.png into a zip file. Make sure all the files are in the root of the zip file (no sub folders).
 11.	Use the zip file to create an app policy to deploy the app or load it for test using the Apps button on your Teams client.
-
 Step 5 – Import and configure the ShoutOut_Summary flow
 
 1.	Open https://powerautomate.microsoft.com and logon with a user who has permissions to create/import flows.
